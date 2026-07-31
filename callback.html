@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Authorization callback — Mindmechanics</title>
+<style>
+  body { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem; font: 16px/1.7 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1a1a1a; }
+  h1 { font-size: 1.4rem; }
+  code, #url { font-family: ui-monospace, Consolas, monospace; font-size: .85rem; }
+  #url { display: block; width: 100%; padding: .7rem .8rem; border: 1px solid #ccc; border-radius: 8px;
+         background: #fafafa; word-break: break-all; margin: .6rem 0; }
+  button { font: inherit; padding: .55rem 1.1rem; border: 1px solid #0b6bcb; background: #0b6bcb;
+           color: #fff; border-radius: 8px; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  .bad { color: #b3261e; }
+  .muted { color: #666; font-size: .92rem; }
+</style>
+</head>
+<body>
+<h1>Authorization callback</h1>
+<p class="muted">This page only displays what TikTok sent back. It stores nothing and sends nothing anywhere.</p>
+
+<div id="out"></div>
+
+<p class="muted">Paste the value above into the terminal running <code>auth-tiktok.mjs</code>.</p>
+
+<script>
+  // แสดงเฉย ๆ ไม่ส่งไปไหน ไม่เก็บ — โค้ดนี้แลกเป็น token ได้ อย่าให้ใครเห็นจอ
+  const out = document.getElementById('out');
+  const p = new URLSearchParams(location.search);
+  const code = p.get('code'), err = p.get('error');
+
+  if (err) {
+    out.innerHTML = '<p class="bad"><strong>TikTok returned an error:</strong> ' +
+      err.replace(/[<>&]/g, '') + ' — ' + (p.get('error_description') || '').replace(/[<>&]/g, '') + '</p>';
+  } else if (!code) {
+    out.innerHTML = '<p class="bad">No <code>?code=</code> in this URL. Start the authorization again.</p>';
+  } else {
+    out.innerHTML = '<p><strong>Copy this entire URL:</strong></p>' +
+      '<div id="url"></div><button id="copy">Copy</button>';
+    document.getElementById('url').textContent = location.href;
+    document.getElementById('copy').onclick = async (e) => {
+      await navigator.clipboard.writeText(location.href);
+      e.target.textContent = 'Copied'; e.target.disabled = true;
+    };
+  }
+</script>
+</body>
+</html>
