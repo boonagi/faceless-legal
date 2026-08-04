@@ -1,82 +1,107 @@
 <!doctype html>
-<html lang="en">
+<html lang="th">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Mindmechanics</title>
-<style>
-  body { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem; font: 16px/1.7 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1a1a1a; }
-  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
-  h2 { font-size: 1.1rem; margin-top: 2rem; }
-  p.sub { color: #666; margin-top: 0; }
-  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
-  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid #e3e3e3; vertical-align: top; }
-  th { background: #f6f6f6; font-size: .9rem; }
-  a { color: #0b6bcb; }
-</style>
+<title>นโยบายความเป็นส่วนตัว — Mindmechanics</title>
+<meta name="description" content="นโยบายความเป็นส่วนตัวของ Mindmechanics — เราไม่เก็บข้อมูลของผู้เข้าชม ไม่มีคุกกี้ ไม่มีการติดตาม">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Privacy Policy</h1>
-<p class="sub">Last updated: 31 July 2026</p>
 
-<h2>1. Scope</h2>
-<p>Mindmechanics ("the Tool") is a private, self-hosted publishing script operated by a single
-individual. It has no users other than the operator, collects nothing from the public, and
-serves no web pages that visitors can interact with.</p>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Mind<span>mechanics</span></a>
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="episodes.html">ตอนทั้งหมด</a>
+    <a href="about.html">ระบบเผยแพร่</a>
+    <a href="terms.html">เงื่อนไข</a>
+    <a href="privacy.html" aria-current="page">ความเป็นส่วนตัว</a>
+  </nav>
+</div></header>
 
-<h2>2. Data we collect from other people</h2>
-<p><strong>None.</strong> The Tool has no sign-up, no forms, no analytics, no cookies, and no
-tracking of any kind. It never reads, stores, or processes the personal data of viewers,
-followers, commenters, or any other person.</p>
+<div class="hero"><div class="wrap">
+  <h1>นโยบายความเป็นส่วนตัว</h1>
+  <p class="lead">ปรับปรุงล่าสุด 4 สิงหาคม 2026 · <a href="privacy-en.html">English version</a></p>
+</div></div>
 
-<h2>3. Data the Tool handles</h2>
-<table>
-  <tr><th>What</th><th>Why</th><th>Where it is kept</th></tr>
-  <tr>
-    <td>OAuth access and refresh tokens for the operator's own social accounts</td>
-    <td>To publish the operator's own videos to the operator's own accounts</td>
-    <td>Environment variables on the operator's own machine and in the private repository's
-        encrypted secrets store. Never transmitted anywhere except to the issuing platform's
-        official API.</td>
-  </tr>
-  <tr>
-    <td>Video files, captions, and comment text written by the operator</td>
-    <td>This is the content being published</td>
-    <td>The operator's machine, and a private object-storage bucket used only as a temporary
-        source for platforms that fetch media by URL. Links to it are signed and expire after
-        three hours.</td>
-  </tr>
-  <tr>
-    <td>Post IDs and timestamps returned by each platform</td>
-    <td>So the Tool does not publish the same episode twice</td>
-    <td>Plain files on the operator's machine</td>
-  </tr>
-</table>
+<section><div class="wrap">
+  <h2>1. ขอบเขต</h2>
+  <p>
+    Mindmechanics ใช้เครื่องมือเผยแพร่ที่เขียนขึ้นเอง ดำเนินการโดยบุคคลคนเดียว
+    ไม่มีผู้ใช้อื่นนอกจากผู้ดูแล ไม่เก็บข้อมูลจากบุคคลทั่วไป
+    และเว็บไซต์นี้ไม่มีหน้าที่ผู้เข้าชมต้องกรอกหรือส่งข้อมูลใด ๆ
+  </p>
+</div></section>
 
-<h2>4. What we do not do</h2>
-<p>The Tool does not sell, share, rent, or transfer any data to third parties. It runs no
-advertising, builds no profiles, and performs no automated decision-making about any person.
-It does not scrape, harvest, or store other users' content.</p>
+<section><div class="wrap">
+  <h2>2. ข้อมูลที่เก็บจากผู้เข้าชม</h2>
+  <p>
+    <strong>ไม่มีเลย</strong> — เว็บนี้ไม่มีระบบสมัคร ไม่มีฟอร์ม ไม่มี analytics ไม่มีคุกกี้
+    และไม่มีการติดตามพฤติกรรมใด ๆ ไม่อ่าน ไม่เก็บ และไม่ประมวลผลข้อมูลส่วนบุคคลของผู้ชม ผู้ติดตาม
+    ผู้แสดงความคิดเห็น หรือบุคคลอื่นใด
+  </p>
+</div></section>
 
-<h2>5. Third-party platforms</h2>
-<p>The Tool sends the operator's own content to TikTok, YouTube, Facebook, and Instagram through
-their official APIs. Once published, that content is handled under each platform's own privacy
-policy.</p>
+<section><div class="wrap">
+  <h2>3. ข้อมูลที่เครื่องมือเผยแพร่ใช้งาน</h2>
+  <div class="scroll"><table>
+    <tr><th>อะไร</th><th>ใช้ทำอะไร</th><th>เก็บไว้ที่ไหน</th></tr>
+    <tr>
+      <td>โทเคนเข้าถึงบัญชีโซเชียลของผู้ดูแลเอง</td>
+      <td>เผยแพร่คลิปของผู้ดูแลไปยังบัญชีของผู้ดูแล</td>
+      <td>ตัวแปรสภาพแวดล้อมในเครื่องของผู้ดูแล และคลังความลับแบบเข้ารหัสของ repository ส่วนตัว · ไม่ถูกส่งไปที่ใดนอกจาก API ทางการของแพลตฟอร์มที่ออกโทเคนนั้น</td>
+    </tr>
+    <tr>
+      <td>ไฟล์คลิป แคปชัน และข้อความคอมเมนต์</td>
+      <td>คือเนื้อหาที่กำลังเผยแพร่</td>
+      <td>เครื่องของผู้ดูแล และที่พักไฟล์แบบส่วนตัวซึ่งใช้เป็นต้นทางชั่วคราวให้แพลตฟอร์มที่ต้องการ URL · ลิงก์มีลายเซ็นและหมดอายุใน 3 ชั่วโมง</td>
+    </tr>
+    <tr>
+      <td>รหัสโพสต์และเวลาที่แต่ละแพลตฟอร์มตอบกลับ</td>
+      <td>ป้องกันการเผยแพร่ตอนเดิมซ้ำ</td>
+      <td>ไฟล์ธรรมดาในเครื่องของผู้ดูแล</td>
+    </tr>
+  </table></div>
+</div></section>
 
-<h2>6. Retention and deletion</h2>
-<p>Tokens remain valid until the operator revokes them in the relevant platform's settings, which
-can be done at any time and takes effect immediately. Local records can be deleted by the
-operator at any time. There is no third-party data to delete because none is ever collected.</p>
+<section><div class="wrap">
+  <h2>4. สิ่งที่เราไม่ทำ</h2>
+  <p>
+    ไม่ขาย ไม่แบ่งปัน ไม่ให้เช่า และไม่ส่งต่อข้อมูลใด ๆ แก่บุคคลที่สาม
+    ไม่ทำโฆษณา ไม่สร้างโปรไฟล์ผู้ใช้ ไม่มีการตัดสินใจอัตโนมัติเกี่ยวกับบุคคลใด
+    และไม่ดึง ไม่เก็บ หรือไม่ประมวลผลเนื้อหาของผู้ใช้รายอื่น
+  </p>
+</div></section>
 
-<h2>7. Children</h2>
-<p>The Tool is not directed at children and is not accessible to anyone but the operator.</p>
+<section><div class="wrap">
+  <h2>5. แพลตฟอร์มภายนอก</h2>
+  <p>
+    เครื่องมือส่งเนื้อหาของผู้ดูแลเองไปยัง TikTok, YouTube, Facebook และ Instagram ผ่าน API ทางการ
+    เมื่อเผยแพร่แล้ว เนื้อหานั้นอยู่ภายใต้นโยบายความเป็นส่วนตัวของแต่ละแพลตฟอร์ม
+  </p>
+</div></section>
 
-<h2>8. Changes</h2>
-<p>This policy may be updated at any time. The date at the top reflects the most recent change.</p>
+<section><div class="wrap">
+  <h2>6. การเก็บรักษาและการลบ</h2>
+  <p>
+    โทเคนมีผลจนกว่าผู้ดูแลจะเพิกถอนในหน้าตั้งค่าของแพลตฟอร์มนั้น ซึ่งทำได้ทุกเมื่อและมีผลทันที
+    บันทึกในเครื่องลบได้ทุกเมื่อโดยผู้ดูแล ไม่มีข้อมูลของบุคคลที่สามให้ลบ เพราะไม่เคยเก็บตั้งแต่แรก
+  </p>
+</div></section>
 
-<h2>9. Contact</h2>
-<p>Questions or requests: <a href="mailto:boonyapat.agi@gmail.com">boonyapat.agi@gmail.com</a></p>
+<section><div class="wrap">
+  <h2>7. เด็กและการติดต่อ</h2>
+  <p>เครื่องมือนี้ไม่ได้มุ่งเป้าไปที่เด็ก และไม่มีผู้ใดเข้าถึงได้นอกจากผู้ดูแล</p>
+  <p style="margin-top:.7rem">คำถามหรือคำขอ: <a href="mailto:boonyapat.agi@gmail.com">boonyapat.agi@gmail.com</a></p>
+</div></section>
 
-<p><a href="index.html">← Back</a></p>
+<footer><div class="wrap">
+  <span>© 2026 Mindmechanics</span>
+  <a href="terms.html">เงื่อนไขการใช้งาน</a>
+  <a href="privacy.html">นโยบายความเป็นส่วนตัว</a>
+  <span class="sp"><a href="mailto:boonyapat.agi@gmail.com">ติดต่อ</a></span>
+</div></footer>
+
 </body>
 </html>
