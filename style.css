@@ -83,3 +83,9 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem; color: var(--in
 footer .wrap { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; align-items: center; }
 footer a { color: var(--ink2); }
 footer .sp { margin-left: auto; }
+
+/* โลโก้ในหัวเว็บ — ต้องเป็นภาพเดียวกับไอคอนแอปที่ส่งให้ TikTok และกับ favicon
+   ผู้ตรวจของ TikTok เทียบสามจุดนี้ตรง ๆ เคยตีกลับมาแล้วเพราะเว็บไม่มีโลโก้เลย */
+.brand { display: inline-flex; align-items: center; gap: .55rem; }
+.brand img { width: 30px; height: 30px; border-radius: 7px; display: block; }
+.hero .mark { width: 76px; height: 76px; border-radius: 16px; display: block; margin-bottom: 1.1rem; }
